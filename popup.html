@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+  <title>页面翻译助手</title>
+</head>
+<body>
+  <div class="container">
+    <h1>🌐 页面翻译助手</h1>
+    <p class="desc">将当前页面翻译为中文</p>
+    <button id="translateBtn" class="btn-primary">翻译当前页面</button>
+    <div id="afterRestore" style="display:none;">
+      <button id="cacheBtn" class="btn-primary btn-cache">⚡ 使用缓存快速翻译</button>
+      <button id="forceBtn" class="btn-secondary btn-warn">🔄 重新翻译（调接口）</button>
+    </div>
+    <button id="restoreBtn" class="btn-secondary" style="display:none;">恢复原文</button>
+    <div id="status" class="status"></div>
+    <div class="footer">
+      <span>目标语言：简体中文</span>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
